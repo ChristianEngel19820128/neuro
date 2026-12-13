@@ -1,0 +1,16 @@
+# KI-gestützte Erzeugung gezielter Prüfwerkzeuge
+
+Status: Architektur- und Effizienzhypothese. Kein Werkzeug oder Modell festgelegt.
+
+## Idee
+Nicht die KI muss alle Daten analysieren. Ein Modell kann eine konkrete Prüffrage in ein kleines deterministisches Werkzeug oder eine Abfrage eines vorhandenen Index übersetzen. Lokale Ausführung liefert reproduzierbare Befunde. Generische Bausteine können wiederverwendet werden, ohne einen universellen Analyzer vorab zu entwickeln.
+
+## Ablauf
+Prüffrage und erwartetes Ergebnis definieren; vorhandene Werkzeuge/Abfragen prüfen; bei Bedarf kleine Regel, Skript oder Instrumentierung anhand öffentlicher/synthetischer Beispiele erzeugen; fachlich und technisch prüfen und mit bekannten positiven und negativen Fällen testen; freigegeben lokal ausführen; Ergebnisse intern validieren und versionieren. Kein beliebiger Shell- oder Netzwerkzugriff für externe Modelle; Quellcode, Logs und Befunde bleiben intern.
+
+## Vergleich
+A: manuelle Prüfung; B: vorhandenes Werkzeug/Abfrage; C: direkter Modellreview (nur zulässige Daten); D: KI-gestützt erzeugtes Spezialwerkzeug. Gemeinsames Prüfziel und Qualitätsgrenzen. Aufwand für Spezifikation, Erzeugung, Validierung, Ausführung, Befundprüfung, Wartung und Wiederverwendung erfassen. Ein kleines Werkzeug lohnt sich nicht automatisch; bei unklarer oder semantischer Fragestellung kann ein Modell geeigneter sein. Keine universelle Werkzeugarchitektur voraussetzen.
+
+Hypothese: Für klar operationalisierbare und wiederholte Prüfungen kann die einmalige Erzeugung und Validierung eines Werkzeugs günstiger sein als wiederholte Modellinferenz. Break-even erst bei vergleichbarer Qualität und zulässigem Datenfluss berechnen.
+
+Bezug zu C01: berichtete schnelle Erstellung eines projektspezifischen Analysewerkzeugs zur Beurteilung von Qualität/Performance als qualitative Motivation, keine kontrollierte Messung. Übertragbarkeit auf andere Sprachen und Prüfziele offen.
