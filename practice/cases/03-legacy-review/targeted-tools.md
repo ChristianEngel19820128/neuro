@@ -14,3 +14,9 @@ A: manuelle Prüfung; B: vorhandenes Werkzeug/Abfrage; C: direkter Modellreview 
 Hypothese: Für klar operationalisierbare und wiederholte Prüfungen kann die einmalige Erzeugung und Validierung eines Werkzeugs günstiger sein als wiederholte Modellinferenz. Break-even erst bei vergleichbarer Qualität und zulässigem Datenfluss berechnen.
 
 Bezug zu C01: berichtete schnelle Erstellung eines projektspezifischen Analysewerkzeugs zur Beurteilung von Qualität/Performance als qualitative Motivation, keine kontrollierte Messung. Übertragbarkeit auf andere Sprachen und Prüfziele offen.
+
+## Dokumentiertes Praxisbeispiel und Übertragungsgrenzen
+
+Siehe [C01 – AGK Static Code Analyzer](../01-sonecbot.md#belegter-anwendungsfall-agk-static-code-analyzer) mit Implementierung, Performance-Untersuchungen und dokumentiertem Community-Feedback. Der Nutzen der lokalen Datenerhebung und der KI-gestützten Interpretation ist für den ursprünglichen Anwendungskontext qualitativ beschrieben; andere Programmierstile erfordern möglicherweise andere Metriken und Erklärungen.
+
+Für C03 deshalb getrennt prüfen: (1) technische Korrektheit der Erhebung, (2) Gültigkeit und Verständlichkeit der Interpretation für den jeweiligen Systemtyp, (3) tatsächlicher Nutzen für die Prüffrage. Synthetische Testfälle bewusst strukturell variieren und auch Fälle berücksichtigen, bei denen ein Werkzeug keine verwertbare Aussage liefert. Erstellungsaufwand nicht mit dem Gesamtaufwand einschließlich vorausgehender Grundlagenuntersuchung, Validierung und Anpassung verwechseln.
