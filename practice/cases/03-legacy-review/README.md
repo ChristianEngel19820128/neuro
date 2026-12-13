@@ -21,3 +21,6 @@ Vergleiche: reine klassische Analyse; klassische Analyse plus lokales Modell; zu
 
 ## Verbindung zu neuro
 Selektive Aktivierung, externe Wissensspeicherung, Kontextrekonstruktion, wirtschaftliche Modellauswahl, Schnittstellenregulation. Sicherheitsgrenzen sind harte Bedingungen und nicht gegen erwarteten Grenznutzen aufrechenbar. Die Eignung des Hybrids ist noch nicht nachgewiesen.
+
+## Entscheidungsgrundlage
+[Varianten und Kostenmodell](options-and-costs.md): klassische Referenz, direkte und selektive Cloud-Ansätze, lokale und hybride Varianten, generische skalierbare API-Kostenszenarien und gemeinsamer Pilot.
