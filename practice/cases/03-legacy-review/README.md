@@ -24,3 +24,6 @@ Selektive Aktivierung, externe Wissensspeicherung, Kontextrekonstruktion, wirtsc
 
 ## Entscheidungsgrundlage
 [Varianten und Kostenmodell](options-and-costs.md): klassische Referenz, direkte und selektive Cloud-Ansätze, lokale und hybride Varianten, generische skalierbare API-Kostenszenarien und gemeinsamer Pilot.
+
+## Übertragung in die betriebliche Untersuchung
+[Evaluierungs- und Entscheidungsvorlage](evaluation-template.md): allgemeine Kennzahlen, interne Erhebungsfelder, zeitlich begrenzter Vergleich und regulatorische Quellen. Konkrete Produktdaten und Termine verbleiben in der geschützten betrieblichen Dokumentation.
