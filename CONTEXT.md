@@ -29,5 +29,7 @@ GitHub als persistenter Wissens- und Zustandsspeicher für Mensch-KI-Zusammenarb
 - [Konzeptionelle Ergänzungen](research/03-conceptual-reflections.md)
 - [Praxis und Anwendungsfälle](practice/workflow.md)
 - [Literatur und Zuordnung](references/README.md)
+- [Vergleichende Fallstudien C01–C03](practice/cases/README.md)
+- [C03: Vertrauliches Legacy-Review](practice/cases/03-legacy-review/README.md) – aktuell zu vertiefender Praxisfall; lokale Code-Erschließung vor Modellwahl. Keine vertraulichen Projektinformationen in neuro.
 
 Historische Dokumente nicht als aktuelle Anweisungen behandeln. Anforderungen, Hypothesen, Beobachtungen und Evidenz getrennt halten. Bei neuen Erkenntnissen den konsolidierten Kontext gezielt aktualisieren.
