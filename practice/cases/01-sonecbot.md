@@ -32,3 +32,8 @@ Der erste dokumentierte externe Bericht vom 02.12.2026 betrifft ein kleines proz
 - Hypothese: Ein generischer Erhebungskern mit projektspezifischer Interpretation oder gezielt ergänzten Regeln könnte die Übertragbarkeit verbessern. Gegenüber einem neuen Spezialwerkzeug ökonomisch prüfen.
 
 Siehe [C03 – gezielte Prüfwerkzeuge](03-legacy-review/targeted-tools.md) und [parametrisierte Benchmarks](03-legacy-review/benchmark-design.md). Keine Änderung am SonecBot-Analyzer durch diese Dokumentation.
+
+### Entstehung der Untersuchungsmethode (ergänzende Anwenderbeobachtung)
+Der Anwender erinnert sich an ungefähr eine Woche intensiver Performance-Untersuchung, während der die Arbeits- und Prüfprozesse mehrfach optimiert wurden. Ein großer Teil der Prüfungen ließ sich automatisieren; einzelne Testreihen dauerten nach seiner Erinnerung etwa 15–30 Minuten. Diese Angaben sind retrospektive Schätzungen, keine Zeitmessung. Aus den Erfahrungen entstand die Entscheidung, ergänzend statische Prüfungen durchzuführen und den Analyzer zu entwickeln. Statische und dynamische Analyse sind komplementär, nicht gleichwertig.
+
+Die Investition erzeugte neben konkreten Optimierungen wiederverwendbare Testverfahren, Wissen und Werkzeuge. Für die praktische Wirtschaftlichkeit menschliche Arbeitszeit, Maschinenlaufzeit, Kalenderlaufzeit und Ressourcenkosten getrennt erfassen. Die kurze Analyzer-Erstellung nicht isoliert als Gesamtaufwand interpretieren; zugleich Grundlagenaufwand nicht jedem späteren Einsatz vollständig erneut zurechnen.
