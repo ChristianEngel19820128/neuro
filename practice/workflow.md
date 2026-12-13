@@ -26,5 +26,9 @@ Der Anwender berichtet über erhebliche Effizienzsteigerungen durch die weiteren
 ## Autonomie und Effizienz
 Autonomiegrad, Anzahl der Agenten, Qualität der Kontextorganisation, menschlicher Steuerungsaufwand, Ergebnisqualität und Projektkontinuität als getrennte Dimensionen untersuchen. Eine eindimensionale Level-Skala kann diese Unterschiede verdecken. Kein Agentennetzwerk als Voraussetzung oder Selbstzweck.
 
+## Vergleichende Fallstudien
+
+Siehe [C01–C03](cases/README.md). Zwei Entwicklungsprojekte mit unterschiedlichen Qualitätsprofilen und ein abstrahierter Legacy-Review erlauben den Vergleich aufgabenabhängiger Wissensstrukturen. Als weitere qualitative Beobachtung wurde der Nutzen eines externen Wissens- und Indexsystems bei lokaler Dokumentenanalyse und -kategorisierung berichtet; Details und Messwerte sind nicht erhoben.
+
 ## Untersuchungsideen
 Vergleich ähnlich komplexer Aufgaben mit und ohne strukturierte Kontextübergabe; menschliche Zeit, Wiederholungen und Ergebnisqualität erfassen. Projektfertigstellung separat von Codevolumen, Commits oder Releases untersuchen. Keine Messpflicht für jede Alltagstätigkeit; Erhebungsaufwand selbst berücksichtigen.
