@@ -37,3 +37,7 @@ Selektive Aktivierung, externe Wissensspeicherung, Kontextrekonstruktion, wirtsc
 - [Pilotmethodik](pilot-methodology.md)
 
 Vorlagen intern ausfüllen; keine ausgefüllten Fassungen nach neuro oder in externe Chats übertragen.
+
+## Ergänzende Untersuchungshypothesen
+- [Parametrisierte synthetische Benchmarks](benchmark-design.md): Aufwand und Qualität nach Größe, Struktur und Interaktionen abschätzen.
+- [KI-gestützte Spezialwerkzeuge](targeted-tools.md): Prüffragen durch gezielt erzeugte und validierte lokale Werkzeuge beantworten; Bezug zu C01.
